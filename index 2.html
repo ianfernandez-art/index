@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WityMusic</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+
+    body { background:#0a1a2f; color:white; }
+
+    header {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:20px 50px; background:#0d2b52;
+    }
+
+    header h1 { color:#4da6ff; }
+
+    nav a {
+      color:white; text-decoration:none; margin-left:20px; transition:0.3s;
+    }
+
+    nav a:hover { color:#4da6ff; }
+
+    .hero {
+      height:100vh; display:flex; flex-direction:column;
+      justify-content:center; align-items:center; text-align:center;
+      background: linear-gradient(180deg, #1e90ff, #0a1a2f);
+      padding:20px;
+    }
+
+    .logo {
+      width:120px; height:120px; border-radius:50%;
+      background:#4da6ff; display:flex; align-items:center;
+      justify-content:center; font-size:40px; font-weight:bold;
+      margin-bottom:20px;
+      box-shadow:0 0 20px rgba(77,166,255,0.6);
+    }
+
+    .hero h2 { font-size:2.8rem; margin-bottom:15px; }
+    .hero p { font-size:1.2rem; max-width:600px; margin-bottom:25px; }
+
+    .btn {
+      padding:15px 30px; background:#4da6ff; border:none;
+      border-radius:30px; color:white; font-size:1rem;
+      cursor:pointer; transition:0.3s;
+    }
+
+    .btn:hover { background:#1e90ff; }
+
+    section { padding:60px 40px; }
+
+    .grid {
+      display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card {
+      background:#112b4a; padding:20px; border-radius:15px;
+      transition:0.3s;
+    }
+
+    .card:hover { transform:translateY(-10px); }
+
+    .card h3 { color:#4da6ff; margin-bottom:10px; }
+
+    .info {
+      max-width:800px; margin:auto; text-align:center;
+      line-height:1.6;
+    }
+
+    footer {
+      text-align:center; padding:20px; background:#0d2b52;
+    }
+  
+
+    .music-icon {
+      font-size: 40px;
+      animation: float 2s infinite ease-in-out;
+      display: inline-block;
+      margin: 10px;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>WityMusic</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Benefícios</a>
+    <a href="#">Baixar</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <span class="music-icon">🎵</span>
+    <span class="music-icon">🎧</span>
+    <span class="music-icon">🎶</span>
+  </div>
+  <div class="logo">
+    <svg width="80" height="80" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="45" fill="#0a1a2f" stroke="#4da6ff" stroke-width="5"/>
+      <text x="50%" y="45%" text-anchor="middle" fill="#4da6ff" font-size="28" font-family="Arial" dy=".3em">WM</text>
+      <text x="50%" y="70%" text-anchor="middle" fill="white" font-size="10" font-family="Arial">Ian</text>
+    </svg>
+  </div>
+  <h2>Música e Podcasts Offline e Grátis</h2>
+  <p>O WityMusic permite ouvir suas músicas favoritas e podcasts sem internet, com qualidade e sem pagar nada.</p>
+  <button class="btn">Baixar Agora</button>
+</section>
+
+<section>
+  <h2 style="text-align:center; margin-bottom:30px;">Por que a música faz bem para o cérebro?</h2>
+  <div class="info">
+    <p>A música estimula várias áreas do cérebro ao mesmo tempo, melhorando a memória, a concentração e o humor. Quando você escuta uma música que gosta, seu cérebro libera dopamina, o hormônio do prazer, ajudando a reduzir o estresse e a ansiedade.</p>
+    <br>
+    <p>Além disso, ouvir música pode melhorar o aprendizado, aumentar a criatividade e até ajudar no sono. Por isso, ter um aplicativo como o WityMusic sempre disponível é uma ótima forma de cuidar da mente.</p>
+  </div>
+</section>
+
+<section style="text-align:center;">
+  <h2 style="margin-bottom:30px;">Experiência com Música</h2>
+  <div class="grid">
+    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4" style="width:100%; border-radius:15px;">
+    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f" style="width:100%; border-radius:15px;">
+    <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76" style="width:100%; border-radius:15px;">
+  </div>
+</section>
+
+<section>
+  <h2 style="text-align:center; margin-bottom:30px;">Motivos para baixar o WityMusic</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Modo Offline</h3>
+      <p>Escute suas músicas sem precisar de internet.</p>
+    </div>
+
+    <div class="card">
+      <h3>Totalmente Grátis</h3>
+      <p>Todos os recursos sem custo algum.</p>
+    </div>
+
+    <div class="card">
+      <h3>Podcasts Inclusos</h3>
+      <p>Conteúdo variado para aprender e se divertir.</p>
+    </div>
+
+    <div class="card">
+      <h3>Sem Anúncios</h3>
+      <p>Experiência limpa e sem interrupções.</p>
+    </div>
+
+    <div class="card">
+      <h3>Fácil de Usar</h3>
+      <p>Interface simples e intuitiva para qualquer pessoa.</p>
+    </div>
+
+    <div class="card">
+      <h3>Alta Qualidade</h3>
+      <p>Som nítido para a melhor experiência musical.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 WityMusic by Ian - Todos os direitos reservados</p>
+</section>
+
+<section style="text-align:center; padding:40px;">
+  <h2 style="margin-bottom:20px;">Sinta a Música</h2>
+  <div class="grid">
+    <img src="https://images.unsplash.com/photo-1511376777868-611b54f68947" style="width:100%; border-radius:15px;">
+    <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81" style="width:100%; border-radius:15px;">
+    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e" style="width:100%; border-radius:15px;">
+  </div>
+</section>
+
+<footer>
+
+</body>
+</html>
